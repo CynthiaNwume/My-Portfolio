@@ -30,7 +30,7 @@ It highlights my featured projects, technical skills, education, and experience 
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/CynthiaNwume/portfolio.git
+git clone https://github.com/CynthiaNwume/my-portfolio.git
 cd portfolio
 npm install
 npm run dev
